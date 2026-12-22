@@ -8,6 +8,12 @@ and CloudTAK plugins, ArcGIS/Esri integrations, and streaming infrastructure, mu
 
 ![Animated constellation of repositories and the systems they share](preview.gif)
 
+**Just want to look?** Open the link above. There is nothing to install. TAK is a family of map apps that
+show a team where everyone is, and each dot on the map is one project built for it. Lines join projects that
+share a system. Prefer reading? The same list is in [PORTFOLIO.md](PORTFOLIO.md).
+
+**Want to run it yourself?** Download or clone this repo and open `index.html` in a browser.
+
 Search or filter by category and status, drag the constellation, and pick any node for a dossier.
 Only public repositories are listed.
 
