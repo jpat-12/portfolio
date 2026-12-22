@@ -3,9 +3,8 @@
 > The public repositories in `jpat-12`'s TAK (Team Awareness Kit) work and the systems they share.
 > Only public repositories are listed.
 >
-> Interactive version: [`index.html`](index.html), live at <https://jpat-12.github.io/portfolio/>
+> Interactive version: <https://jonathan.pattara.us/constellation/>
 
-<!-- generated:start -->
 **24 repositories, 6 shared systems.** ⑂ = upstream fork
 
 ## Shared systems
@@ -83,4 +82,3 @@ A repo rarely stands alone; most plug into one or more of these.
 | Docs | 2 |
 | Archive | 3 |
 | Upstream | 3 |
-<!-- generated:end -->
